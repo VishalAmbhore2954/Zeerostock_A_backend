@@ -10,7 +10,12 @@ app.get('/',(req,res)=>{
 });
 
 app.use(cors({
-    origin: "http://localhost:62449"
+
+    //Local
+    // origin: "http://localhost:62449"
+
+    //Production
+    origin: "https://zeerostock-a-frontend.vercel.app/"
 }));
 
 app.use('/api/products',productRoutes);
