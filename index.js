@@ -15,7 +15,7 @@ app.use(cors({
     // origin: "http://localhost:62449"
 
     //Production
-    origin: "https://zeerostock-a-frontend.vercel.app/"
+    origin: "https://zeerostock-a-frontend.vercel.app"
 }));
 
 app.use('/api/products',productRoutes);
